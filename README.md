@@ -1,0 +1,2 @@
+# odugu
+about git project
